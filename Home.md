@@ -21,5 +21,5 @@ All written communication will be done in English. Verbal communication can be d
 
 #### Colors 
 Gray #A3A3A3
-Green #009C68
+Green #00966F
 
