@@ -1,4 +1,4 @@
-# Restaurant PALACIO DE LA FRITADA
+# SITIO WEB Palacio De La Fritada
 the Web site of restaurant
 
 ## Index
