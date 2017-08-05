@@ -19,3 +19,7 @@ All written communication will be done in English. Verbal communication can be d
 | Quick messages and updates | Apple iMessage | . |
 | Github | Guide | https://guides.github.com/ |
 
+#### Colors 
+Gray #A3A3A3
+Green #009C68
+
